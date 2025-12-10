@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/settingsLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor"
+    tools:context=".SettingsFragment">
+
+    <!-- 🌟 Top App Bar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primaryColor"
+
+        android:titleTextColor="@color/onPrimaryColor"
+
+        app:menu="@menu/menu_settings"
+        android:elevation="6dp"
+        app:layout_scrollFlags="scroll|enterAlways"
+        app:popupTheme="@style/ThemeOverlay.Material3.Light" />
+
+    <!-- 🌟 Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="60dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- 👤 User Info Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="@color/surfaceColor"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/tvUserFullName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="Melane Msipa"
+                        android:textColor="@color/textColor"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvUserEmail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="mmsipa@tmt.africa"
+                        android:textColor="@color/gray"
+                        android:textSize="15sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ⚙️ Settings Options Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="@color/surfaceColor"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/buttonHelp"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:insetTop="8dp"
+                        android:insetBottom="8dp"
+                        android:text="Help &amp; Support"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/textColor"
+                        app:icon="@drawable/ic_help"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/primaryColor"
+                        app:rippleColor="@color/primaryLightColor" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/buttonTerms"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:insetTop="8dp"
+                        android:insetBottom="8dp"
+                        android:text="Terms &amp; Conditions"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/textColor"
+                        app:icon="@drawable/ic_policy"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/primaryColor" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/buttonAbout"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:insetTop="8dp"
+                        android:insetBottom="8dp"
+                        android:text="About PayMyFines"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/textColor"
+                        app:icon="@drawable/ic_info"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/primaryColor" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/buttonAccount"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:insetTop="8dp"
+                        android:insetBottom="8dp"
+                        android:text="Account Settings"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/textColor"
+                        app:icon="@drawable/ic_account"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/primaryColor" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/buttonNotifications"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:insetTop="8dp"
+                        android:insetBottom="8dp"
+                        android:text="Notification Preferences"
+                        android:textAlignment="viewStart"
+                        android:textColor="@color/textColor"
+                        app:icon="@drawable/ic_notifications"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/primaryColor" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- 🚪 Logout Button -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/surfaceColor"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnLogout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="8dp"
+                        android:text="Logout"
+                        android:textAllCaps="false"
+                        android:textColor="@color/onPrimaryColor"
+                        android:fontFamily="sans-serif-medium"
+                        app:backgroundTint="@color/primaryDarkColor"
+                        app:cornerRadius="12dp"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/onPrimaryColor"
+                        app:rippleColor="@color/primaryLightColor" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Progress Loader -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:indeterminateTint="@color/primaryColor"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Apply parent button -->
+    <item
+        android:id="@+id/action_apply"
+        android:title="Apply"
+        android:icon="@drawable/apply_arrow_left"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_apply_reduction"
+                android:title="Apply for Reduction" />
+
+            <item
+                android:id="@+id/action_apply_redirection"
+                android:title="Apply for Redirection" />
+        </menu>
+    </item>
+
+    <!-- Settings -->
+    <item
+        android:id="@+id/action_settings"
+        android:title="Settings"
+        app:showAsAction="never" />
+
+    <!-- ✅ Cart icon -->
+    <item
+        android:id="@+id/action_cart"
+        android:title="Cart"
+        android:icon="@drawable/ic_cart"
+        app:showAsAction="always" />
+
+</menu>
+
+
+    <!--
+    <?xml version="1.0" encoding="utf-8"?>
+    <menu xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        &lt;!&ndash; Apply Dropdown Menu &ndash;&gt;
+        <item
+            android:id="@+id/action_apply"
+            android:title="Apply"
+            android:icon="@drawable/apply_arrow_left"
+            app:showAsAction="never">
+
+            <menu>
+                <item
+                    android:id="@+id/action_apply_reduction"
+                    android:title="Apply for Reduction" />
+
+                <item
+                    android:id="@+id/action_apply_redirection"
+                    android:title="Apply for Redirection" />
+            </menu>
+        </item>
+
+        &lt;!&ndash; Settings &ndash;&gt;
+        <item
+            android:id="@+id/action_settings"
+            android:title="Settings"
+            app:showAsAction="never" />
+
+        &lt;!&ndash; ✅ Cart Icon &ndash;&gt;
+        <item
+            android:id="@+id/action_cart"
+            android:title="Cart"
+            android:icon="@drawable/ic_cart"
+            app:showAsAction="always" />
+
+    </menu>
+    -->

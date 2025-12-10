@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:layout_marginHorizontal="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/surfaceColor"
+    app:strokeColor="@color/primaryLightColor"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp"
+        android:gravity="center_vertical">
+
+        <!-- Left colored circle (fine state icon placeholder) -->
+        <FrameLayout
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_marginEnd="12dp">
+
+            <ImageView
+                android:id="@+id/imageStateType"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dp"
+                android:scaleType="centerInside"
+                android:contentDescription="Fine status"
+                android:background="@drawable/bg_fine_state_circle"
+                android:src="@drawable/ic_fines"
+                android:backgroundTintMode="src_in" />
+        </FrameLayout>
+
+        <!-- Middle details section -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingEnd="8dp">
+
+            <!-- Reference -->
+            <TextView
+                android:id="@+id/textRef"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reference: 123456789"
+                android:textStyle="bold"
+                android:textColor="@color/textColor"
+                android:textSize="16sp"
+                android:layout_marginBottom="2dp" />
+
+            <!-- Offence / Charge -->
+            <TextView
+                android:id="@+id/textCharge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Speeding on N1"
+                android:textSize="14sp"
+                android:textColor="@color/gray"
+                android:layout_marginBottom="2dp" />
+
+            <!-- Date -->
+            <TextView
+                android:id="@+id/textDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date: 2024-06-01"
+                android:textSize="13sp"
+                android:textColor="@color/gray" />
+        </LinearLayout>
+
+        <!-- Right-aligned fine amount -->
+        <TextView
+            android:id="@+id/textAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="R500.00"
+            android:textStyle="bold"
+            android:textColor="@color/primaryDarkColor"
+            android:textSize="15sp"
+            android:gravity="end"
+            android:paddingStart="8dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

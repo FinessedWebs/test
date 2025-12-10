@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base app theme -->
+    <style name="Theme.PayMyFines22" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryContainer">@color/primaryDarkColor</item>
+        <item name="colorOnPrimary">@color/onPrimaryColor</item>
+
+        <!-- Background and surface -->
+        <item name="android:colorBackground">@color/backgroundColor</item>
+
+        <!-- Toolbar and NavigationBar styling -->
+        <item name="android:statusBarColor">@color/primaryDarkColor</item>
+        <item name="android:navigationBarColor">@color/primaryColor</item>
+
+        <!-- Use Material 3 components -->
+        <!--<item name="materialToolbarStyle">@style/Widget.Material3.Toolbar</item>-->
+    </style>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_fines"
+        android:title="Fines" />
+
+    <item
+        android:id="@+id/vehicleFragment"
+        android:icon="@drawable/ic_vehicle"
+        android:title="Vehicle" />
+
+    <item
+        android:id="@+id/notificationsFragment"
+        android:icon="@drawable/ic_notifications"
+        android:title="Notifications" />
+</menu>

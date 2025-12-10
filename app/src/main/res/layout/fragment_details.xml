@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/backgroundColor">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Fine Icon Area -->
+        <FrameLayout
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/imageStateType"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="20dp"
+                android:src="@drawable/ic_fines"
+                android:background="@drawable/bg_fine_state_circle"/>
+        </FrameLayout>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/textChargeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Speeding Violation"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginBottom="6dp"
+            android:textColor="@color/textColor"/>
+
+        <!-- Issuing Authority -->
+        <TextView
+            android:id="@+id/textIssuingAuthority"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Issued by: Tshwane Metro Police"
+            android:textSize="14sp"
+            android:layout_marginBottom="18dp"
+            android:textColor="@color/gray"/>
+
+        <!-- Card with Fine Info -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="@color/surfaceColor">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/textNoticeNumber"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Notice Number: ---"
+                    android:textColor="@color/textColor"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:id="@+id/textOffenceDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Offence Date: ---"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/textColor"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:id="@+id/textOffenceLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Location: ---"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/textColor"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:id="@+id/textAmountDue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Amount Due: R0.00"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@color/primaryDarkColor"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Download Details -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonDownload"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Download Details"
+            android:textAllCaps="false"
+            android:textColor="@color/onPrimaryColor"
+            app:backgroundTint="@color/accentColor"
+            app:cornerRadius="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Add to Cart -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonAddToCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add to Cart"
+            android:textAllCaps="false"
+            android:textColor="@color/onPrimaryColor"
+            app:backgroundTint="@color/primaryColor"
+            app:cornerRadius="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

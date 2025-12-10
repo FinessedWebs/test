@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    android:layout_marginHorizontal="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Fine Icon -->
+        <ImageView
+            android:id="@+id/cartFineIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_fines"
+            android:padding="6dp"
+            android:background="@drawable/bg_fine_state_circle"
+            android:contentDescription="Fine icon" />
+
+        <!-- Trash Icon (Remove from Cart) -->
+        <ImageButton
+            android:id="@+id/btnRemoveFromCart"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_delete"
+            app:tint="@color/state_due"
+            android:contentDescription="Remove" />
+
+        <!-- Fine Info -->
+        <LinearLayout
+            android:id="@+id/cartFineInfoLayout"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/cartFineIcon"
+            android:layout_toStartOf="@id/btnRemoveFromCart"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp">
+
+            <!-- Charge Title -->
+            <TextView
+                android:id="@+id/textCharge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Speeding Violation"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/textColor"/>
+
+            <!-- Notice Number -->
+            <TextView
+                android:id="@+id/cartFineReference"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Notice: 123456789"
+                android:textSize="13sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="2dp"/>
+
+            <!-- Location -->
+            <TextView
+                android:id="@+id/cartFineDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location: Johannesburg CBD"
+                android:textSize="13sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="2dp"/>
+
+            <!-- Amount -->
+            <TextView
+                android:id="@+id/textAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="R500.00"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/textColor"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>
